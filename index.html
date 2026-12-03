@@ -274,6 +274,232 @@
     <header>
         <img src="profile.jpeg" alt="Kokoro Tomita" class="profile-img">
         <h1>Kokoro Tomita | 冨田こころ</h1>
+  header {
+            text-align: center;
+            padding: 6rem 0 4rem;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            letter-spacing: 0.1em;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--accent-color);
+            padding: 4px;
+        }
+
+        .tagline {
+            font-size: 1rem;
+            color: #555;
+            font-style: italic;
+        }
+
+        nav {
+            text-align: center;
+            margin-bottom: 6rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            border-bottom: none;
+            color: #888;
+            padding: 5px 0;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        section {
+            margin-bottom: 6rem;
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            border-bottom: 1px solid var(--line-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+            color: var(--secondary-color);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .category-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent-color);
+            border-left: 2px solid var(--accent-color);
+            padding-left: 0.75rem;
+            margin: 3.5rem 0 1.5rem;
+            font-family: "Helvetica Neue", sans-serif;
+        }
+
+        .bio-text {
+            font-size: 1.05rem;
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-card {
+            margin-bottom: 2.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid var(--line-color);
+        }
+
+        .project-card:last-child {
+            border-bottom: none;
+        }
+
+        .project-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.5rem;
+            border-bottom: none;
+        }
+
+        .project-meta {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 1rem;
+            display: block;
+            font-style: italic;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            padding: 0.1rem 0.5rem;
+            border-radius: 999px;
+            border: 1px solid var(--line-color);
+            margin-right: 0.3rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            color: #777;
+        }
+        
+        .cv-item {
+            display: flex;
+            margin-bottom: 2.5rem;
+        }
+
+        .cv-year {
+            min-width: 140px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .cv-detail {
+            flex: 1;
+        }
+
+        .cv-role {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .cv-org {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+            font-size: 0.95rem;
+        }
+
+        .cv-desc {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #aaa;
+            padding: 4rem 0;
+            border-top: 1px solid var(--line-color);
+        }
+
+/* 📱 スマートフォン表示向けのレスポンシブ最適化 (画面幅が600px以下) */
+        @media (max-width: 600px) {
+            .container {
+                padding: 0.8rem 0.8rem 2rem; /* 左右の余白を狭めて画面幅を有効活用 */
+            }
+
+            header {
+                padding: 3rem 0 2.5rem; /* ヘッダーの余白をコンパクトに */
+            }
+
+            header h1 {
+                font-size: 1.5rem; /* スマホ画面に合わせて名前のサイズを最適化 */
+            }
+
+            nav {
+                margin-bottom: 3rem;
+                display: grid;
+                grid-template-columns: repeat(2, 1fr); /* メニューを2列の押しやすいボタン形式に */
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0;
+                padding: 10px; /* 親指でタップしやすい広めの領域を確保 */
+                background-color: rgba(0, 0, 0, 0.02); /* ボタンの境界がわかりやすい薄い背景 */
+                border-radius: 4px;
+                font-size: 0.8rem;
+            }
+
+            section {
+                margin-bottom: 3rem; /* セクション間のスクロール量を軽減 */
+            }
+
+            /* 💡 Bio、論文・プロジェクトの説明、CVの説明を一括で0.8remに最適化 */
+            .bio-text,
+            .project-card,
+            .project-card p,
+            .cv-desc {
+                text-align: left; /* 英文の単語間に不自然な空白ができるのを防ぐため左寄せに */
+                font-size: 0.8rem;
+                line-height: 1.7; /* 小さい文字でも読みやすいように行間を微調整 */
+            }
+
+            /* 論文タイトルのサイズもスマホ向けに少しだけ調整（お好みで） */
+            .project-title {
+                font-size: 1rem;
+            }
+
+            .cv-item {
+                flex-direction: column; /* 年号と詳細を縦並びに変更 */
+                margin-bottom: 2rem;
+            }
+
+            .cv-year {
+                margin-bottom: 0.3rem;
+                font-weight: bold;
+                color: var(--accent-color); /* タイムラインが追いやすいよう年号を強調 */
+            }
+        }
+    </style>
+</head>
+<body>
+    
+<div class="container">
+
+    <header>
+        <img src="profile.jpeg" alt="Kokoro Tomita" class="profile-img">
+        <h1>Kokoro Tomita | 冨田こころ</h1>
     </header>
 
     <nav>
@@ -286,9 +512,12 @@
     <section id="about">
         <div class="section-title">About</div>
         <p class="bio-text">
-Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, working at the intersection of critical medical humanities, the history and philosophy of psychiatry, and narrative studies. Her doctoral research examines the emergence of middle-voice thinking in modern Japanese psychiatry, with particular attention to how clinical encounters shape psychiatric knowledge and understandings of subjectivity and agency. Her broader research explores alternative possibilities for care, including in AI-mediated encounters in contemporary society.        <p class="bio-text">
-            Currently enrolled in the International PhD Program in East Asia and the Making of the Modern World, Academia Sinica. B.A. in International Liberal Studies (SILS), Sociology and Gender Studies Certificates at Waseda University; M.A. in Literary Studies (DFLL) at National Taiwan University. 
-            She welcomes inquiries about her research and potential collaborations. 
+Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, working at the intersection of critical medical humanities, the history and philosophy of psychiatry, and narrative studies. Her doctoral research examines the emergence of middle-voice thinking in modern Japanese psychiatry, with particular attention to how clinical encounters shape psychiatric knowledge and understandings of subjectivity and agency. Her broader research explores alternative possibilities for care, including in AI-mediated encounters in contemporary society.
+        </p>
+        <p class="bio-text">
+            Currently enrolled in the International PhD Program in East Asia and the Making of the Modern World (TIGP), Academia Sinica and National Chengchi University. B.A. in International Liberal Studies (SILS), Sociology and Gender Studies Certificates at Waseda University; M.A. in Literary Studies (DFLL) at National Taiwan University. 
+            She welcomes inquiries about her research and potential collaborations.
+        </p>
     </section>
 
     <section id="research">
@@ -298,13 +527,22 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
         <div class="project-card">
             <span class="tag">Critical AI Studies</span><span class="tag">Philosophy of Technology</span><span class="tag">Queer Feminist Theory</span>
             <br>
-            <a href="https://link.springer.com/article/10.1007/s00146-026-02851-y" target="_blank" class="project-title">
+            <a href="https://link.springer.com/article/10.1007/s00146-026-02851-y" target="_blank" rel="noopener noreferrer" class="project-title">
                 Compulsory Autonomy in AI: Unmasking Hidden Labor Through Queer Feminist Theory
             </a>
-            <span class="project-meta">AI & Society, Springer Nature (2026) | <a href="https://link.springer.com/article/10.1007/s00146-026-02851-y" target="_blank">DOI: https://doi.org/10.1007/s00146-026-02851-y</a></span>
+            <span class="project-meta">AI & Society, Springer Nature (2026) | <a href="https://link.springer.com/article/10.1007/s00146-026-02851-y" target="_blank" rel="noopener noreferrer">DOI: https://doi.org/10.1007/s00146-026-02851-y</a></span>
             <p>
                 This article theorizes compulsory autonomy as the discursive regime that sustains the cultural fantasy of autonomous Artificial Intelligence (AI) by converting structural dependence into fixable anomalies (foreclosure) and rendering constitutive supports unthinkable (erasure). Drawing on Bernard Stiegler and Judith Butler’s theory, the article shows how dominant AI narratives preempt the legibility of ongoing human and material labor.
             </p>
+        </div>
+
+        <div class="category-label">Forthcoming Publication</div>
+        <div class="project-card">
+            <span class="tag">Critical AI Studies</span><span class="tag">Ethics of Care</span><span class="tag">Queer Feminist Theory</span>
+            <br>
+            <span class="project-title">Dreaming Otherwise: A Manifesto for Non-Reductive Attending</span>
+            <span class="project-meta"><i>Untranslated Dreams: Uneven Manifestos</i>, inaugural collection of <a href="https://www.aiforall.asia/" target="_blank" rel="noopener noreferrer">AI for ALL / ALL for AI</a> | Forthcoming</span>
+            <p>Accepted for publication; expected to appear in early January 2027.</p>
         </div>
 
         <div class="category-label">Under Review</div>
@@ -330,9 +568,29 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
             </p>
         </div>
 
-         <div class="category-label">Public Scholarship</div>
+        <div class="category-label">Research Projects &amp; Presentations</div>
         <div class="project-card">
-          <span class="project-title"><a href="https://www.waseda.jp/inst/gscenter/news/2022/01/25/5493/" target="_blank"> 絶対恋愛になる世界vs絶対恋愛にならない私ーAロマンティックAセクシュアルー (Beyond Compulsory Romance and Sexuality: Aro/Ace Lives and Everyday Norms)</a></span>
+            <span class="tag">Critical AI Studies</span><span class="tag">Ethics of Care</span><span class="tag">Research-based Design</span>
+            <br>
+            <a href="https://www.etat.com/projects/P20261007151830113" target="_blank" rel="noopener noreferrer" class="project-title">AI-Response Receipt: A Queer-Feminist Inquiry into AI-Mediated Care</a>
+            <span class="project-meta">AI for ALL: Opening Act, Taiwan Festival 2026 | October 23, 2026 | Online presentation</span>
+            <p>
+                Building on my account of compulsory autonomy, this project shifts attention from narratives about AI to narratives mediated by AI. Through a research-based design prototype, it examines how AI responses participate in the narration and interpretation of human experience, particularly in encounters involving suffering and care. The prototype pairs an AI-generated response with a digital “receipt” that makes its interpretive assumptions available for critical reflection while situating it within the human labor and material infrastructures that sustain AI. Drawing on queer feminist theories of opacity, reparative reading, and care, the project explores annotation as a practice of attending to what an answer presupposes, enables, and leaves open to other readings.
+            </p>
+        </div>
+
+        <div class="category-label">Public Scholarship</div>
+        <div class="project-card">
+            <span class="tag">Subaltern Studies</span><span class="tag">Postcolonial Theory</span><span class="tag">Politics of Knowledge</span>
+            <br>
+            <a href="https://iccs.chss.nycu.edu.tw/en/news.php?USN=1740" target="_blank" rel="noopener noreferrer" class="project-title">Who Can Listen? Subaltern Studies and the Politics of Knowledge: Report on “How Postcolonial is Subaltern Studies?: On Critical Subalternism” (I)</a>
+            <span class="project-meta">International Center for Cultural Studies (ICCS), National Yang Ming Chiao Tung University | November 10, 2026 | Critical forum report</span>
+            <p>
+                This report examines debates over the relationship between Subaltern Studies and postcolonial critique, with particular attention to scholarly authority, the politics of historical knowledge, and the relationship between academic critique and contemporary political struggles. Moving from the question of whether the subaltern can speak to that of who can listen, it asks whose experiences become recognizable as knowledge and how critical scholarship might remain responsive to experiences that challenge its own assumptions.
+            </p>
+        </div>
+        <div class="project-card">
+          <span class="project-title"><a href="https://www.waseda.jp/inst/gscenter/news/2022/01/25/5493/" target="_blank" rel="noopener noreferrer"> 絶対恋愛になる世界vs絶対恋愛にならない私ーAロマンティックAセクシュアルー (Beyond Compulsory Romance and Sexuality: Aro/Ace Lives and Everyday Norms)</a></span>
             <span class="project-meta">Waseda University, Gender and Sexuality Center (2021)</span>
             <p>
                 Designed and facilitated a large-scale online public event on aromantic and asexual experiences, drawing approximately 450 participants. The program combined individual reflection, a researcher-led introduction, and a panel discussion with community speakers on self-identification, interpersonal difficulties and coping strategies, and the norms that produce those difficulties. 
@@ -346,8 +604,17 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
         <div class="cv-item">
             <div class="cv-year">2026 – Present</div>
             <div class="cv-detail">
+                <span class="cv-role">Student Project Member</span>
+                <span class="cv-org"><a href="https://www.aiforall.asia/" target="_blank" rel="noopener noreferrer">AI for ALL / ALL for AI: Cross-Disciplinary Partnerships in Arts, Humanities, and Engineering</a></span>
+                <div class="cv-desc">International collaborative project bringing together arts, humanities, and engineering for critical and creative inquiry into AI.</div>
+            </div>
+        </div>
+
+        <div class="cv-item">
+            <div class="cv-year">2026 – Present</div>
+            <div class="cv-detail">
                 <span class="cv-role">Editorial Board Member</span>
-                <span class="cv-org"> <a href="https://cjdproject.web.nycu.edu.tw/" target="_blank">CJD: Conflict, Justice, Decolonization: Asia in Transition in the 21st Century</a></span>
+                <span class="cv-org"> <a href="https://cjdproject.web.nycu.edu.tw/" target="_blank" rel="noopener noreferrer">CJD: Conflict, Justice, Decolonization: Asia in Transition in the 21st Century</a><br>International Center for Cultural Studies (ICCS), National Yang Ming Chiao Tung University</span>
             </div>
         </div>
         
@@ -360,7 +627,7 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
         </div>
 
         <div class="cv-item">
-            <div class="cv-year">2023 – 2025</div>
+            <div class="cv-year">2024 – 2025</div>
             <div class="cv-detail">
                 <span class="cv-role">Research Assistant | “Enlightenment, Resistance, and the Path to Self-Awareness: East Asian Shakespeare and Colonial Modernity”</span>
                 <span class="cv-org">National Taiwan University, Dept. of Foreign Languages and Literatures</span>
@@ -368,7 +635,7 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
         </div>
 
         <div class="cv-item">
-            <div class="cv-year">2022 – 2023</div>
+            <div class="cv-year">2023 – 2024</div>
             <div class="cv-detail">
                 <span class="cv-role">Teaching Assistant | European Literature 1350–1800</span>
                 <span class="cv-org">National Taiwan University, Dept. of Foreign Languages and Literatures</span>
@@ -379,7 +646,7 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
             <div class="cv-year">2022 – 2026</div>
             <div class="cv-detail">
                 <span class="cv-role">Multilingual DEI Communications & Youth Work</span>
-                <span class="cv-org"><a href="https://pridehouse.jp/" target="_blank">Pride House Tokyo</a></span>
+                <span class="cv-org"><a href="https://pridehouse.jp/" target="_blank" rel="noopener noreferrer">Pride House Tokyo</a></span>
                 <div class="cv-desc">Developed multilingual community materials, ace aro allyship training; and facilitated in-person & online safer space for LGBTQ+ youth and children.</div>
             </div>
         </div>
@@ -388,24 +655,30 @@ Kokoro Tomita is an interdisciplinary researcher from Japan based in Taiwan, wor
             <div class="cv-year">2019 – 2022</div>
             <div class="cv-detail">
                 <span class="cv-role">Student Staff</span>
-                <span class="cv-org"><a href="https://www.waseda.jp/inst/gscenter/" target="_blank">Waseda University Gender &amp; Sexuality Center</a></span>
+                <span class="cv-org"><a href="https://www.waseda.jp/inst/gscenter/" target="_blank" rel="noopener noreferrer">Waseda University Gender &amp; Sexuality Center</a></span>
                 <div class="cv-desc">
                     Organized and facilitated a public-facing event and sustained a safer space for LGBTQ+ students and those who are interested in gender and sexuality issues on campus.
                 </div>
+            </div>
         </div>
     </section>
 
     <section id="contact">
         <div class="section-title">Contact</div>
         <p style="text-align: center;">
-            <a href="mailto:r11122017@ntu.edu.tw">Email</a> &nbsp;/&nbsp; 
-            <a href="https://philpeople.org/profiles/kokoro-tomita" target="_blank">PhilPeople</a> 
+            <a href="mailto:tomita0001@as.edu.tw">Email</a> &nbsp;/&nbsp; 
+            <a href="https://philpeople.org/profiles/kokoro-tomita" target="_blank" rel="noopener noreferrer">PhilPeople</a> 
         </p>
     </section>
 
     <footer>
         &copy; 2026 Kokoro Tomita.
     </footer>
+
+</div>
+
+</body>
+</html>
 
 </div>
 
